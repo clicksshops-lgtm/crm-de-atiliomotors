@@ -1,0 +1,7 @@
+{
+  "name": "AtilioMotors crm",
+  "description": "La plataforma más completa para autos y motos. Financiamiento inteligente, grupos comunitarios (Motosan) y sorteos exclusivos.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
